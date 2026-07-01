@@ -1,0 +1,35 @@
+body{
+    font-family:Arial;
+    background:#eef2f7;
+}
+
+header{
+    background:#1e40af;
+    color:white;
+    padding:15px;
+}
+
+section{
+    background:white;
+    margin:20px;
+    padding:20px;
+    border-radius:10px;
+}
+
+input, select, button{
+    padding:10px;
+    margin:5px;
+}
+
+.card{
+    background:#3b82f6;
+    color:white;
+    padding:10px;
+    margin:10px;
+    display:inline-block;
+}
+
+table{
+    width:100%;
+    margin-top:10px;
+}

@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>University ERP System</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<header>
+    <h2>🎓 University ERP Portal</h2>
+</header>
+
+<!-- LOGIN -->
+<section id="login">
+
+    <h2>Login</h2>
+
+    <input id="user" placeholder="Username">
+    <input id="pass" type="password" placeholder="Password">
+
+    <select id="role">
+        <option>Admin</option>
+        <option>Student</option>
+        <option>Staff</option>
+    </select>
+
+    <button onclick="login()">Login</button>
+
+</section>
+
+<!-- DASHBOARD -->
+<section id="dashboard" style="display:none">
+
+    <h2>Dashboard</h2>
+
+    <div class="card">Students: <span id="tStudents">0</span></div>
+    <div class="card">Staff: <span id="tStaff">0</span></div>
+    <div class="card">Courses: <span id="tCourses">0</span></div>
+
+</section>
+
+<!-- STUDENT -->
+<section id="student" style="display:none">
+
+    <h2>Student Management</h2>
+
+    <input id="sid" placeholder="ID">
+    <input id="sname" placeholder="Name">
+    <input id="sdept" placeholder="Dept">
+
+    <button onclick="addStudent()">Add</button>
+
+    <table border="1">
+        <thead>
+            <tr><th>ID</th><th>Name</th><th>Dept</th><th>Action</th></tr>
+        </thead>
+        <tbody id="studentTable"></tbody>
+    </table>
+
+</section>
+
+<!-- STAFF -->
+<section id="staff" style="display:none">
+
+    <h2>Staff Management</h2>
+
+    <input id="fid" placeholder="Faculty ID">
+    <input id="fname" placeholder="Name">
+    <input id="fsalary" placeholder="Salary">
+
+    <button onclick="addStaff()">Add</button>
+
+    <div id="staffList"></div>
+
+</section>
+
+<!-- COURSE -->
+<section id="course" style="display:none">
+
+    <h2>Course Management</h2>
+
+    <input id="ccode" placeholder="Course Code">
+    <input id="cname" placeholder="Course Name">
+
+    <button onclick="addCourse()">Add Course</button>
+
+</section>
+
+<!-- ATTENDANCE -->
+<section id="attendance" style="display:none">
+
+    <h2>Attendance</h2>
+
+    <input id="attId" placeholder="Student ID">
+    <input id="attPer" placeholder="Percentage">
+
+    <button onclick="addAttendance()">Save</button>
+
+</section>
+
+<!-- EXAM -->
+<section id="exam" style="display:none">
+
+    <h2>Exam & Result</h2>
+
+    <input id="markId" placeholder="Student ID">
+    <input id="mark" placeholder="Marks">
+
+    <button onclick="addResult()">Save Result</button>
+
+</section>
+
+<script src="script.js"></script>
+
+</body>
+</html>
